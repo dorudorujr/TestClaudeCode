@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:note.com)",
+      "WebSearch",
+      "WebFetch(domain:developers.openai.com)"
+    ]
+  }
+}
